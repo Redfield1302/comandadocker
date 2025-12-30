@@ -1,0 +1,16 @@
+# Dependências
+node_modules
+npm-debug.log
+
+# Arquivos de ambiente
+.env
+.env.example
+
+# Arquivos de build
+build
+dist
+.git
+.gitignore
+README.md
+DEPLOY_SUPABASE.md
+*.zip
